@@ -5,14 +5,14 @@ Repositori ini berisi kode sumber (*source code*) resmi dari pengembangan sistem
 
 ---
 
-## 📄 Informasi Publikasi
-* **Judul Artikel:** *[Sistem Informasi Inventaris Barang pada Dinas Komunikasi dan Informatika Kabupaten Banyuasin Berbasis Web]*
+## Informasi Publikasi
+* **Judul Artikel:** Sistem Informasi Inventaris Barang pada Dinas Komunikasi dan Informatika Kabupaten Banyuasin Berbasis Web
 * **Penulis:** Vika Emilia, dkk.
 * **Instansi:** Dinas Komunikasi dan Informatika Kabupaten Banyuasin
 
 ---
 
-## 🛠️ Teknologi yang Digunakan (*Tech Stack*)
+## Teknologi yang Digunakan (Tech Stack)
 * **Backend:** PHP 8.3+, Laravel Framework v13.x (Arsitektur MVC)
 * **Frontend:** Laravel Blade, Tailwind CSS, Alpine.js v3.14, HTML5 Canvas 2D API (Tanda Tangan Elektronik)
 * **Database:** SQLite (*default*) / MySQL / MariaDB
@@ -20,13 +20,12 @@ Repositori ini berisi kode sumber (*source code*) resmi dari pengembangan sistem
 
 ---
 
-## 🚀 Panduan Instalasi Lokal
+## Panduan Instalasi Lokal
 
 1. **Clone repositori ini:**
    ```bash
    git clone https://github.com
    cd emilia
-
    ```
 
 2. **Install dependensi PHP:**
@@ -53,12 +52,12 @@ Repositori ini berisi kode sumber (*source code*) resmi dari pengembangan sistem
 
 ---
 
-## 🔑 Akun Demo Pengujian (*Role-Based Access Control*)
-*(Sesuaikan email dan kata sandi di bawah ini dengan data pada DatabaseSeeder Anda)*
+## Akun Demo Pengujian (Role-Based Access Control)
 
-| Peran (*Role*) | Email / Username | Kata Sandi | Hak Akses Utama |
+| Peran (Role) | Email / Username | Kata Sandi | Hak Akses Utama |
 | :--- | :--- | :--- | :--- |
 | **Super Admin (Kepala Dinas)** | `kadis@banyuasinkab.go.id` | `password` | Monitoring seluruh aset, laporan, dan persetujuan |
 | **Admin Aset (Pengurus Barang)** | `aset@banyuasinkab.go.id` | `password` | Kelola master barang, barang masuk/keluar, cetak BAST |
 | **Teknisi TIK** | `teknisi@banyuasinkab.go.id` | `password` | Penanganan laporan kerusakan & pencatatan riwayat servis |
 | **Pegawai Bidang** | `pegawai@banyuasinkab.go.id` | `password` | Pengajuan laporan kerusakan aset & melihat inventaris bidang |
+
