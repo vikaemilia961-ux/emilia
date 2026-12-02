@@ -25,7 +25,7 @@ Repositori ini berisi kode sumber (*source code*) resmi dari pengembangan sistem
 1. **Clone repositori ini:**
    ```bash
   git clone https://github.com/vikaemilia961-ux/emilia.git
-   cd emilia
+  cd emilia
    ```
 
 2. **Install dependensi PHP:**
