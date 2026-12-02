@@ -23,15 +23,15 @@ Repositori ini berisi kode sumber (*source code*) resmi dari pengembangan sistem
 ## Panduan Instalasi Lokal
 
 1. **Clone repositori ini:**
-   ```bash
-  git clone https://github.com/vikaemilia961-ux/emilia.git
-  cd emilia
-   ```
+```bash
+git clone https://github.com
+cd emilia
+```
 
 2. **Install dependensi PHP:**
-   ```bash
-   composer install
-   ```
+```bash
+composer install
+```
 
 3. **Konfigurasi file environment (`.env`):**
    ```bash
